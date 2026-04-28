@@ -1,0 +1,9 @@
+customtkinter
+pydirectinput
+pyautogui
+opencv-python
+pytesseract
+mss
+keyboard
+numpy
+Pillow
